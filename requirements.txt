@@ -1,0 +1,11 @@
+crewai
+langgraph
+langchain
+langchain-community
+python-dotenv
+duckduckgo-search
+textstat
+textblob
+plotext
+pandas
+tabulate
